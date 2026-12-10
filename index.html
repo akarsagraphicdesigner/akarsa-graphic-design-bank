@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bank Konten Desain Grafis AGI</title>
+  <link rel="icon" href="https://lh3.googleusercontent.com/d/1-1CLDWSH3N70LtwvcOMi7-f_aj39eU1Q">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background-color: #05050a;
+    }
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+      background-color: #05050a;
+    }
+  </style>
+</head>
+<body>
+  <iframe
+    id="agiDashboardFrame"
+    src="https://script.google.com/macros/s/AKfycbwv_Y6_rX5ndxypGyulKLCGpyoX8b5Vq8vZZC_fSy_WBlGJ0IgGxAtd9QuTiE9L741O/exec"
+    title="Dashboard Bank Konten Desain Grafis AGI"
+    allow="clipboard-read; clipboard-write; fullscreen"
+    allowfullscreen>
+  </iframe>
+</body>
+</html>
+```[cite: 6]
+
+### Cara Upload ke Netlify
+* Simpan kode di atas sebagai file bernama **`index.html`** di dalam sebuah folder baru (misalnya `bank-konten-agi`).
+* Buka dashboard **Netlify**, lalu *drag and drop* folder **`bank-konten-agi`** tersebut ke area *deploy* manual situs Anda.
+* Setelah terbit, buka **Site configuration / Domain management > Change site name** untuk mengatur subdomain kustom gratis Anda (misalnya `bank-konten-agi.netlify.app`).
+* Pastikan *deployment* Google Apps Script sudah di-*publish* dengan akses **Anyone** dan `XFrameOptionsMode.ALLOWALL` aktif agar halaman muncul di dalam `<iframe>`[cite: 5, 6].
+
+Setelah Anda mengunggah file `index.html` ini ke Netlify, apakah halaman dashboard berhasil muncul di URL `.netlify.app` Anda?
